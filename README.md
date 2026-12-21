@@ -53,7 +53,7 @@ Or in two steps, which also lets you browse everything in the marketplace:
 /plugin install dotnet-seo@dipjyoti-skills
 ```
 
-The one-step form needs Claude Code 2.1.275 or later. While the repository is private, your git client needs access to it (GitHub CLI login, SSH key, or credential manager).
+The one-step form needs Claude Code 2.1.275 or later.
 
 To update later, run `/plugin marketplace update dipjyoti-skills`.
 
@@ -122,6 +122,8 @@ Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) fo
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+
+This is a community project. It is not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.
 
 <div align="center">
 <sub>Made by <a href="https://dipjyotisikder.com">Dipjyoti Sikder</a></sub>
