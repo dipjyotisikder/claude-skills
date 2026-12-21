@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/mark-white.svg">
-  <img src=".github/assets/mark-teal.svg" alt="" width="72">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-white.svg">
+  <img src=".github/assets/logo.svg" alt="Claude Skills for .NET" width="84">
 </picture>
 
 # Claude Skills for .NET
