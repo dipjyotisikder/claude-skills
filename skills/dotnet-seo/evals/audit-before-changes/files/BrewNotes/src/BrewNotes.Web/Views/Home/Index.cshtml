@@ -1,0 +1,21 @@
+@model List<Post>
+@{
+    Layout = "_LandingLayout";
+}
+<section class="hero">
+    <img src="/images/hero.png" loading="lazy">
+    <h1>Better coffee at home</h1>
+    <p>Short, practical notes on brewing, grinding and storing coffee.</p>
+</section>
+<section>
+    <h2>Latest notes</h2>
+    @foreach (var post in Model)
+    {
+        <article class="card">
+            <img src="@post.CoverImage">
+            <h3><a asp-controller="Blog" asp-action="Post" asp-route-slug="@post.Slug">@post.Title</a></h3>
+            <p>@post.Summary</p>
+        </article>
+    }
+    <p><a asp-controller="Blog" asp-action="Index">All notes</a></p>
+</section>

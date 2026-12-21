@@ -1,0 +1,28 @@
+{
+  "name": "dipjyoti-skills",
+  "owner": {
+    "name": "Dipjyoti Sikder"
+  },
+  "metadata": {
+    "description": "Claude skills for .NET developers, tested on real projects.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dotnet-seo",
+      "description": "Audit and fix the SEO of ASP.NET websites (MVC, Razor Pages, Blazor, MVC 5) on any hosting, and prove each fix on the running site.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Dipjyoti Sikder"
+      },
+      "homepage": "https://github.com/dipjyotisikder/claude-skills/tree/main/skills/dotnet-seo",
+      "repository": "https://github.com/dipjyotisikder/claude-skills",
+      "license": "Apache-2.0",
+      "keywords": ["dotnet", "aspnet-core", "blazor", "razor-pages", "seo", "core-web-vitals"],
+      "category": "development",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/dotnet-seo"]
+    }
+  ]
+}

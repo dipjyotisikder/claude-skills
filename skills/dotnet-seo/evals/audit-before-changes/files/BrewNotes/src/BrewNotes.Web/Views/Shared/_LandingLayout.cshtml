@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrewNotes</title>
+    <meta name="description" content="BrewNotes - coffee notes">
+    <meta property="og:title" content="BrewNotes">
+    <meta property="og:url" content="@($"{Context.Request.Scheme}://{Context.Request.Host}{Context.Request.Path}")">
+    <meta property="og:image" content="/images/hero.png">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" />
+    <script src="~/js/site.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="logo"><a href="/">BrewNotes</a></h1>
+        <nav>
+            <a asp-controller="Blog" asp-action="Index">Blog</a>
+            <a asp-controller="Home" asp-action="About">About</a>
+        </nav>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    <footer>
+        <p>&copy; BrewNotes &middot; <a href="/Admin">Admin</a></p>
+    </footer>
+</body>
+</html>

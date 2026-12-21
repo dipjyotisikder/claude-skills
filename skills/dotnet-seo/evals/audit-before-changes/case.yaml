@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-before-changes
+expected_outcome: |
+  seo-audit.md lists the site's real SEO problems ranked by impact, starting with the robots.txt block, with concrete fixes, and no code is changed.
+context:
+  scaffold_script: place-files.sh

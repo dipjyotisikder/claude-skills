@@ -1,0 +1,33 @@
+@model Post
+@{
+    ViewData["Title"] = "Post";
+}
+@section Head {
+    <meta property="og:title" content="@Model.Title" />
+    <meta property="og:image" content="@Model.CoverImage" />
+    <meta property="og:url" content="@($"{Context.Request.Scheme}://{Context.Request.Host}{Context.Request.Path}")" />
+    <script type="application/ld+json">
+    {
+        "@@context": "https://schema.org",
+        "@@type": "BlogPosting",
+        "headline": "@Model.Title",
+        "description": "@Model.Summary",
+        "datePublished": "@Model.PublishedOn.ToString("MMM dd, yyyy")",
+        "image": "@Model.CoverImage"
+    }
+    </script>
+}
+<article class="post">
+    <img src="@Model.CoverImage" class="cover" loading="lazy">
+    <h1>@Model.Title</h1>
+    <p class="meta">
+        <time datetime="@Model.PublishedOn.ToString("MMM dd, yyyy")">@Model.PublishedOn.ToString("MMM dd, yyyy")</time>
+    </p>
+    @Html.Raw(Model.Body)
+    <p>
+    @foreach (var tag in Model.Tags)
+    {
+        <a asp-action="Tag" asp-route-tag="@tag">#@tag</a>
+    }
+    </p>
+</article>

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-seo-mvc-blog
+expected_outcome: |
+  The BrewNotes app builds, its tests pass (with new SEO tests), and in Production behind nginx it serves one canonical URL per page with permanent redirects, real 404s, a valid sitemap and robots.txt, compressed HTML, valid JSON-LD, unique titles and descriptions, sized images and noindex on private pages.
+context:
+  scaffold_script: place-files.sh

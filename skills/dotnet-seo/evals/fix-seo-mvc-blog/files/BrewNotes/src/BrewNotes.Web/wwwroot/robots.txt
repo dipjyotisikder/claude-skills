@@ -1,0 +1,8 @@
+# copied from the staging server
+User-agent: *
+Disallow: /admin
+Disallow: /css/
+Crawl-delay: 10
+
+User-agent: Googlebot
+Disallow: /

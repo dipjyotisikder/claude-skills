@@ -1,0 +1,30 @@
+@model List<Post>
+@{
+    ViewData["Title"] = "Blog";
+    var page = (int)ViewBag.Page;
+}
+<h1>@ViewBag.Heading</h1>
+<form action="/blog/search" method="get">
+    <input name="q" placeholder="Search notes">
+    <button type="submit">Search</button>
+</form>
+<div id="post-list">
+@foreach (var post in Model)
+{
+    <article class="card">
+        <img src="@post.CoverImage">
+        <h2><a asp-action="Post" asp-route-slug="@post.Slug">@post.Title</a></h2>
+        <p>@post.Summary</p>
+        <p>
+        @foreach (var tag in post.Tags)
+        {
+            <a asp-action="Tag" asp-route-tag="@tag">#@tag</a>
+        }
+        </p>
+    </article>
+}
+</div>
+@if (ViewBag.HasMore)
+{
+    <button id="load-more" data-next-page="@(page + 1)">Load more</button>
+}
