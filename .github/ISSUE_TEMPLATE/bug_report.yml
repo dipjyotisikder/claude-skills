@@ -1,0 +1,33 @@
+name: Bug report
+description: A skill gave wrong advice, missed something, or a script misbehaved.
+labels: [bug]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - dotnet-seo
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did Claude or the script do, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: The parts that matter, such as framework and version, rendering model, hosting, proxy or CDN, and the Claude Code version.
+      placeholder: ".NET 9, Razor Pages, Azure App Service (Linux), Cloudflare, Claude Code 2.1.x"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Prompts, the audit report, response headers or logs. Remove secrets and private URLs.
+      render: text

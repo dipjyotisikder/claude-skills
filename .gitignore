@@ -1,0 +1,10 @@
+bin/
+obj/
+__pycache__/
+*.pyc
+*-workspace/
+*.zip
+*.skill
+.vs/
+.idea/
+*.user
